@@ -116,3 +116,7 @@ Always open to exciting projects, open-source collaborations, and tech conversat
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF007F,50:7B2CBF,100:0D0221&height=120&section=footer&text=HAPPY%20CODING%20%2F%2F%20STAY%20CURIOUS%20%F0%9F%9A%80%E2%9C%A8&fontSize=20&fontColor=00F5D4&fontAlignY=68" width="100%" alt="Cyberpunk Footer"/>
 </div>
+
+<div align="center">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/alyan0111/alyan0111/output/github-contribution-grid-snake-dark.svg" />
+</div>
