@@ -5,67 +5,51 @@
 
 <!-- Neon Typing Terminal -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2800&pause=900&color=00F5D4&center=true&vCenter=true&width=700&lines=%3E_SYSTEM.INIT()%3A+Hello+World!+I'm+Aliyan+Karim+%F0%9F%91%8B;%3E_ROLE%3A+Passionate+MERN+Stack+Developer+%F0%9F%9A%80;%3E_FRONTEND%3A+Pixel-perfect+React.js+interfaces+%E2%9C%A8;%3E_BACKEND%3A+Scalable+Node.js+%26+Express.js+APIs+%E2%9A%A1;%3E_STATUS%3A+Turning+coffee+into+clean%2C+modular+code+%E2%98%95" alt="Typing SVG" />
-  </a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2800&pause=900&color=00F5D4&center=true&vCenter=true&width=700&lines=%3E_SYSTEM.INIT()%3A+Hello+World!+I'm+Aliyan+Karim+%F0%9F%91%8B;%3E_ROLE%3A+Passionate+MERN+Stack+Developer+%F0%9F%9A%80;%3E_FRONTEND%3A+Pixel-perfect+React.js+interfaces+%E2%9C%A8;%3E_BACKEND%3A+Scalable+Node.js+%26+Express.js+APIs+%E2%9A%A1;%3E_STATUS%3A+Turning+coffee+into+clean%2C+modular+code+%E2%98%95" alt="Typing SVG" /></a>
 </div>
 
 <br/>
 
-<!-- Neon Social Badges & Live Profile Counter -->
+<!-- Neon Social Badges & Live Profile Counter (no extra whitespace inside <a> tags) -->
 <div align="center">
-  <a href="https://www.linkedin.com/in/aliyan-karim-95007517b" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=00F5D4&labelColor=0D0221&color=7B2CBF" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:alikarim0111@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=FF007F&labelColor=0D0221&color=FF007F" alt="Gmail"/>
-  </a>
-  <a href="https://github.com/alyan0111?tab=repositories">
-    <img src="https://img.shields.io/badge/REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=00F5D4&labelColor=0D0221&color=00F5D4" alt="GitHub Repos"/>
-  </a>
+  <a href="https://www.linkedin.com/in/aliyan-karim-95007517b" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=00F5D4&labelColor=0D0221&color=7B2CBF" alt="LinkedIn"/></a>&nbsp;
+  <a href="mailto:alikarim0111@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=FF007F&labelColor=0D0221&color=FF007F" alt="Gmail"/></a>&nbsp;
+  <a href="https://github.com/alyan0111?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=00F5D4&labelColor=0D0221&color=00F5D4" alt="GitHub Repos"/></a>&nbsp;
   <img src="https://komarev.com/ghpvc/?username=alyan0111&label=NETRUNNERS&color=FF007F&style=for-the-badge" alt="Profile Views"/>
 </div>
 
 <br/>
 
----
+<!-- Section 1: System Profile -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0221,50:3C096C,100:FF007F&height=52&section=header&text=%2F%2F%20SYSTEM_PROFILE%20:%20ALIYAN_KARIM&fontSize=20&fontColor=00F5D4&fontAlign=50&fontAlignY=52&animation=fadeIn" width="100%" alt="System Profile"/>
+</div>
 
-## ⚡ `// SYSTEM_PROFILE: ALIYAN_KARIM`
+<br/>
 
-```javascript
-const netrunner = {
-  handle: "alyan0111",
-  name: "Aliyan Karim",
-  class: "MERN Stack Developer",
-  specialties: ["Pixel-Perfect React UIs", "Node.js & Express APIs", "Third-Party Integrations"],
-  databases: ["MongoDB", "Firebase", "MySQL"],
-  corePrinciples: ["Clean Code", "Modular Architecture", "Problem Solving"],
-  offGrid: ["Exploring New Tech", "Open-Source Contributions", "Coffee ☕"],
-  status: "OPEN_FOR_COLLABORATION"
-};
-```
-
-<details>
-<summary><b>🕹️ [EXPAND] Access Full Developer Transmission</b></summary>
+<div align="center">
+  <b>MERN Stack Developer</b> passionate about building robust, scalable web applications with clean code and modular architecture.
+</div>
 
 <br/>
 
 - 🚀 **Front-End Engineering:** As a front-end enthusiast, I thrive on crafting intuitive and pixel-perfect user interfaces using **React.js**, **Redux**, **Tailwind CSS**, and **Bootstrap**.
-- ⚡ **Server-Side Magic:** I'm equally adept at handling the backend with **Node.js** and **Express.js** — designing **RESTful APIs** and integrating third-party services seamlessly.
+- ⚡ **Server-Side Magic:** Equally adept at handling the backend with **Node.js** and **Express.js** — designing **RESTful APIs** and integrating third-party services seamlessly.
 - 💡 **Data Layer:** I've got **MongoDB** covered for flexible, dynamic backends, alongside **Firebase** and **MySQL** for structured and real-time workloads.
-- 🛠️ **Version Control & Craft:** **Git** and **GitHub** are my trusted companions, ensuring clean workflows across every repository built with modular architecture in mind.
-- 🚴 **Outside the Matrix:** You'll find me exploring emerging technologies, contributing to open-source projects, and enjoying a good cup of coffee while contemplating the next big build.
+- 🛠️ **Version Control & Craft:** **Git** and **GitHub** are my trusted companions, ensuring seamless collaboration across every repository.
+- 🚴 **Outside of Coding:** Exploring emerging technologies, contributing to open-source projects, and enjoying a good cup of coffee ☕ while contemplating the next big project.
 
-</details>
+<br/>
 
----
+<!-- Section 2: Cyber Arsenal -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0221,50:3C096C,100:FF007F&height=52&section=header&text=%2F%2F%20CYBER_ARSENAL%20:%20TECH_STACK&fontSize=20&fontColor=00F5D4&fontAlign=50&fontAlignY=52&animation=fadeIn" width="100%" alt="Tech Stack"/>
+</div>
 
-## 🧬 `// CYBER_ARSENAL (TECH STACK)`
+<br/>
 
 <div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,redux,html,css,bootstrap,tailwind,nodejs,express,mongodb,firebase,mysql,git,github,vscode,cpp&theme=dark&perline=8" alt="Tech Stack Icons" />
-  </a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,redux,html,css,bootstrap,tailwind,nodejs,express,mongodb,firebase,mysql,git,github,vscode,cpp&theme=dark&perline=8" alt="Tech Stack Icons" /></a>
 </div>
 
 <br/>
@@ -85,13 +69,18 @@ const netrunner = {
 
 </details>
 
----
+<br/>
 
-## 📊 `// TELEMETRY & DIAGNOSTICS`
+<!-- Section 3: Telemetry & Diagnostics -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0221,50:3C096C,100:FF007F&height=52&section=header&text=%2F%2F%20TELEMETRY%20:%20GITHUB_DIAGNOSTICS&fontSize=20&fontColor=00F5D4&fontAlign=50&fontAlignY=52&animation=fadeIn" width="100%" alt="GitHub Diagnostics"/>
+</div>
+
+<br/>
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=alyan0111&show_icons=true&bg_color=0D0221&title_color=00F5D4&icon_color=FF007F&text_color=E0E7FF&border_color=9D4EDD" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alyan0111&layout=compact&bg_color=0D0221&title_color=00F5D4&text_color=E0E7FF&border_color=FF007F" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=alyan0111&show_icons=true&bg_color=0D0221&title_color=00F5D4&icon_color=FF007F&text_color=E0E7FF&border_color=9D4EDD" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=alyan0111&layout=compact&bg_color=0D0221&title_color=00F5D4&text_color=E0E7FF&border_color=FF007F" alt="Top Languages" />
 </div>
 
 <br/>
@@ -103,19 +92,23 @@ const netrunner = {
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alyan0111&bg_color=0D0221&color=00F5D4&line=FF007F&point=FCEE09&area=true&area_color=7B2CBF&custom_title=alyan0111%20Contribution%20Pulse" width="95%" alt="Contribution Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alyan0111&theme=synthwave" width="90%" alt="GitHub Activity Summary" />
 </div>
 
----
+<br/>
 
-## 📡 `// ESTABLISH_UPLINK`
+<!-- Section 4: Establish Uplink -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0221,50:3C096C,100:FF007F&height=52&section=header&text=%2F%2F%20ESTABLISH_UPLINK%20:%20CONNECT&fontSize=20&fontColor=00F5D4&fontAlign=50&fontAlignY=52&animation=fadeIn" width="100%" alt="Connect"/>
+</div>
+
+<br/>
 
 <div align="center">
 
 Always open to exciting projects, open-source collaborations, and tech conversations over coffee ☕.
 
-[![Email](https://img.shields.io/badge/SEND_SIGNAL-alikarim0111%40gmail.com-FF007F?style=for-the-badge&logo=gmail&logoColor=00F5D4&labelColor=0D0221)](mailto:alikarim0111@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/NEURAL_LINK-LinkedIn-9D4EDD?style=for-the-badge&logo=linkedin&logoColor=00F5D4&labelColor=0D0221)](https://www.linkedin.com/in/aliyan-karim-95007517b)
+[![Email](https://img.shields.io/badge/SEND_SIGNAL-alikarim0111%40gmail.com-FF007F?style=for-the-badge&logo=gmail&logoColor=00F5D4&labelColor=0D0221)](mailto:alikarim0111@gmail.com) [![LinkedIn](https://img.shields.io/badge/NEURAL_LINK-LinkedIn-9D4EDD?style=for-the-badge&logo=linkedin&logoColor=00F5D4&labelColor=0D0221)](https://www.linkedin.com/in/aliyan-karim-95007517b)
 
 </div>
 
